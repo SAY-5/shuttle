@@ -45,7 +45,7 @@ class CommitMailer < ActionMailer::Base
     end
   end
 
-  # Notifies the user who submitted the Commit that error(s) occured during import.
+  # Notifies the user who submitted the Commit that error(s) occurred during import.
   # An email will only be sent if the Commit has a User associated with it.
   #
   # @param [Commit] commit The Commit that has been imported.
